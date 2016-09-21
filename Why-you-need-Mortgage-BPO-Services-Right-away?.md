@@ -22,6 +22,8 @@ below 7 services with round-the-clock support.
                         of documents as per document types
 2. Loan Boarding – Entering initial information from 1003, Income, 
                    Credit, Title & all disclosures available
+
+
 3. Pre-QC – Verifying the data entered in Calyx or Encompass360 
             & informing the Loan officer on missing documents & 
             findings
