@@ -32,6 +32,8 @@ below 7 services with round-the-clock support.
 5. Initial Submission to Underwriter –Clear Underwriting Conditions 
                                       to take the loan to clear to close, 
                                       Uploading the loan package
+
+
 6. Post-Closing Package – Creating post-closing package as per state 
                           regulatory guidelines
 7. Workforce Management Tool – Outsourcing Mortgage companies
