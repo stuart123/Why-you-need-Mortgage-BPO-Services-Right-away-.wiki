@@ -16,6 +16,8 @@ What is the quick 7 step Guide to knowing which Mortgage BPO 
 Services provider is The Best? The one that provides all the 
 below 7 services with round-the-clock support.
  
+
+
 1. Stacking & Indexing –Split of documents and classification 
                         of documents as per document types
 2. Loan Boarding – Entering initial information from 1003, Income, 
